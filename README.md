@@ -29,4 +29,9 @@ Venho de Relações Internacionais e hoje trabalho onde negócio e tecnologia se
 - Estudando: engenharia de software, IA aplicada a negócios e governança de tecnologia
 - Pesquisando: fragmentação digital, sanções internacionais e dependências de código aberto
 
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/let%C3%ADcia-hack-036a01180)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hackleticiarash@gmail.com)
+
 📍 Curitiba/PR
