@@ -1,4 +1,4 @@
-# Olá, eu sou a Letícia Hack 👋
+# Olá, eu sou a Letícia 👋
 
 **Analista de Transformação de Processos** na PUCPR · Estudante de **Engenharia de Software** · MBA em **IA, Data Science e Big Data**
 
